@@ -1,0 +1,6 @@
+[project]
+name = "ujang-cpp-hello"
+slug = "ujang-cpp-hello"
+
+[amem]
+server = "https://amem.flusci.org"
